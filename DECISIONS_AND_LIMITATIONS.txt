@@ -1,0 +1,34 @@
+# Firmware Simulation – Decisions and Limitations
+
+## 1. Project Overview
+This project simulates firmware behaviour using fictional sensor monitoring data. The Python program reads sensor records from Practice Data.csv, checks the sensor values against their thresholds, and generates simulation_output.csv.
+
+## 2. Input Data
+- Input file: Practice Data.csv
+- Data type: Synthetic practice data
+- Total input records: 24
+- Fields used: sample_id, timestamp, sensor, value, threshold, status
+
+## 3. Design Decisions and Assumptions
+1. Python was selected to implement the firmware simulation.
+2. CSV was used as the input and output data format.
+3. The input file is read from the same directory as the Python script.
+4. If the sensor value is greater than the threshold, the result is marked ALERT.
+5. If the sensor value is less than or equal to the threshold, the result is marked NORMAL.
+6. Original input data is preserved, and the simulation result is written to a separate output file.
+
+## 4. Validation
+- Total records processed: 24
+- Valid records: 24
+- Output file generated: simulation_output.csv
+- Threshold states are calculated using the defined comparison rule.
+
+## 5. Limitations
+1. This is a software-based simulation using synthetic practice data.
+2. No physical sensors or microcontroller hardware were connected.
+3. The threshold values are supplied practice values and are not calibrated against real devices.
+4. The program does not test real-time sensor acquisition or hardware communication.
+5. The ALERT and NORMAL states are based only on the threshold comparison.
+
+## 6. Conclusion
+The firmware simulation successfully processed the 24 practice records and generated an output CSV containing the calculated threshold states. The results demonstrate the basic sensor threshold-monitoring logic in a simulated environment.
